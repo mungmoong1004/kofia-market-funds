@@ -79,6 +79,6 @@ if not failed:
 else:  # 기준일은 기존 값 유지, 협회 지연 표시
     prev = open("docs/data/updated.txt").read().strip()
     base = prev.split(" · 최신 거래일 ")[1].split(" · ")[0] if " · 최신 거래일 " in prev else "—"
-    line = f"{d['updated']} KST · 최신 거래일 {base} · 협회 자료 지연(점검·차단), 지수만 네이버로 갱신"
+    line = f"{d['updated']} KST · 최신 거래일 {base} · 지수 네이버 보충"
 with open("docs/data/updated.txt", "w") as f:
     f.write(line + "\n")
